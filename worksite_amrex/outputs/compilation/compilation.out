@@ -1,0 +1,18 @@
+[ 33%] Building CXX object CMakeFiles/executable.dir/exercises/coord.cpp.o
+[ 66%] Linking CXX executable executable
+[100%] Built target executable
+Successfully make the modified files.
+[1782137421.670655] [wn01:818805:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782137421.675804] [wn01:818806:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782137421.675804] [wn01:818804:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782137421.691683] [wn01:818807:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+Initializing AMReX (26.05-38-g728cddf4f1c2)...
+MPI initialized with 4 MPI processes
+MPI initialized with thread support level 0
+AMReX (26.05-38-g728cddf4f1c2) initialized
+Hello World from AMReX!
+
+Resolution (x,y,z): (1.5625, 1.5625, 1.5625) Mpc
+
+(i, j, k): (1, 31, 47)
+AMReX (26.05-38-g728cddf4f1c2) finalized

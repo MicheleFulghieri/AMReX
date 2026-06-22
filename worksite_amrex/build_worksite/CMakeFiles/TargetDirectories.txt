@@ -1,0 +1,3 @@
+/data/mfulghieri/amrex_project/worksite_amrex/build_worksite/CMakeFiles/executable.dir
+/data/mfulghieri/amrex_project/worksite_amrex/build_worksite/CMakeFiles/edit_cache.dir
+/data/mfulghieri/amrex_project/worksite_amrex/build_worksite/CMakeFiles/rebuild_cache.dir

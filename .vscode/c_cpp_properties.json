@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/data/mfulghieri/amrex_project/amrex/**",
+                "/usr/lib/x86_64-linux-gnu/openmpi/include",
+                "${workspaceFolder}/amrex-tutorials/GuidedTutorials/HelloWorld/build/_deps/amrex_code-src/Src/Base",
+                "${workspaceFolder}/amrex-tutorials/GuidedTutorials/HelloWorld/build/_deps/amrex_code-build"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "c17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
