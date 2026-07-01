@@ -1,12 +1,16 @@
 Loading gcc-11.3.0/ompi-4.1.4_nccl
   Loading requirement: slurm-22.05.7
-[1782128565.465051] [wn01:812385:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
-[1782128565.467433] [wn01:812384:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
-[1782128565.487406] [wn01:812386:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
-[1782128565.488031] [wn01:812383:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782383615.337420] [wn01:1224165:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782383615.337956] [wn01:1224168:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782383615.360428] [wn01:1224167:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782383615.377894] [wn01:1224166:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
 Initializing AMReX (26.05-38-g728cddf4f1c2)...
 MPI initialized with 4 MPI processes
 MPI initialized with thread support level 0
 AMReX (26.05-38-g728cddf4f1c2) initialized
 Hello World from AMReX!
+
+Resolution (x,y,z): (1.5625, 1.5625, 1.5625) Mpc
+
+(i, j, k): (1, 31, 47)
 AMReX (26.05-38-g728cddf4f1c2) finalized

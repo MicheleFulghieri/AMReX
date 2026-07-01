@@ -1,7 +1,7 @@
 #include <AMReX.H>
 #include <AMReX_Print.H>
 
-#include "exercises/coord.hpp"
+#include "exercises/cic.hpp"
 
 
 
@@ -15,7 +15,11 @@ int main(int argc, char* argv[]) {
         amrex::Print() << "Hello World from AMReX!\n";
 
         // Execution of the exercise
-        exercise_coord();
+        amrex::Print() << "Execution of the exercise...\n";
+        exercise_cic();
+
+        amrex::Print() << "\n" << std::endl;
+        amrex::Print() << "--------------------------------------" << std::endl;
     }
 
     // Finalize AMReX: cleans up memory and closes MPI communication

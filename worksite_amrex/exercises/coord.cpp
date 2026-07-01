@@ -4,7 +4,7 @@
 
 
 void exercise_coord() {
-    amrex::IntVect lo(0,0,0);
+    amrex::IntVect lo(0, 0, 0);
     amrex::IntVect hi(63, 63, 63);
     amrex::Box domain(lo, hi, amrex::IndexType::TheCellType());
 

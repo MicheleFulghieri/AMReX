@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/executable.dir/exercises/coord.cpp.o"
-  "CMakeFiles/executable.dir/exercises/coord.cpp.o.d"
+  "CMakeFiles/executable.dir/exercises/cic.cpp.o"
+  "CMakeFiles/executable.dir/exercises/cic.cpp.o.d"
   "CMakeFiles/executable.dir/main.cpp.o"
   "CMakeFiles/executable.dir/main.cpp.o.d"
   "executable"

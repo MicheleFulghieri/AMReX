@@ -1,18 +1,32 @@
-[ 33%] Building CXX object CMakeFiles/executable.dir/exercises/coord.cpp.o
+Loading gcc-11.3.0/ompi-4.1.4_nccl
+  Loading requirement: slurm-22.05.7
+[ 33%] Building CXX object CMakeFiles/executable.dir/exercises/cic.cpp.o
 [ 66%] Linking CXX executable executable
 [100%] Built target executable
 Successfully make the modified files.
-[1782137421.670655] [wn01:818805:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
-[1782137421.675804] [wn01:818806:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
-[1782137421.675804] [wn01:818804:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
-[1782137421.691683] [wn01:818807:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782920630.867474] [wn01:2034429:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782920630.867474] [wn01:2034430:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782920630.886137] [wn01:2034431:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
+[1782920630.886137] [wn01:2034432:0]     ucp_context.c:1849 UCX  WARN  UCP API version is incompatible: required >= 1.14, actual 1.13.1 (loaded from /opt/share/libs/gcc-11.3.0/ucx-1.13.1/lib/libucp.so.0)
 Initializing AMReX (26.05-38-g728cddf4f1c2)...
 MPI initialized with 4 MPI processes
 MPI initialized with thread support level 0
 AMReX (26.05-38-g728cddf4f1c2) initialized
 Hello World from AMReX!
+Execution of the exercise...
 
-Resolution (x,y,z): (1.5625, 1.5625, 1.5625) Mpc
+Domain initialization...
 
-(i, j, k): (1, 31, 47)
+Box: ((0,0,0) (31,31,31) (0,0,0))    Physical domain: (RealBox 0 1 0 1 0 1 )
+
+Particle Container initialization...
+Real comp (SoA): 1    Int comp (SoA): 1
+Number of tiles in the map: 0
+
+--- Enter in the box [0], Local tile [0] ---
+   > Inserted particle: 1 in position (0.5, 0.5, 0.5)
+Plotfiles saved in ./outputs
+
+
+--------------------------------------
 AMReX (26.05-38-g728cddf4f1c2) finalized

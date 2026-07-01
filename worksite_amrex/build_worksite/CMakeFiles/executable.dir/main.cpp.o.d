@@ -378,18 +378,18 @@ CMakeFiles/executable.dir/main.cpp.o: \
  /usr/include/c++/11/bits/locale_facets_nonio.tcc \
  /usr/include/c++/11/bits/locale_conv.h \
  /usr/include/c++/11/bits/quoted_string.h \
- /data/mfulghieri/amrex_project/worksite_amrex/exercises/coord.hpp \
+ /data/mfulghieri/amrex_project/worksite_amrex/exercises/cic.hpp \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_BoxArray.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_BoxList.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Periodicity.H \
  /usr/include/c++/11/cstddef \
- /data/mfulghieri/amrex_project/install_amrex/include/AMReX_DistributionMapping.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_RealBox.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_RealVect.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Utility.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Demangle.H \
  /usr/include/c++/11/cxxabi.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/cxxabi_tweaks.h \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_DistributionMapping.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Random.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_RandomEngine.H \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FileSystem.H \
@@ -397,4 +397,119 @@ CMakeFiles/executable.dir/main.cpp.o: \
  /usr/include/c++/11/chrono /usr/include/c++/11/ratio \
  /usr/include/c++/11/bits/parse_numbers.h \
  /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Geometry.H \
- /data/mfulghieri/amrex_project/install_amrex/include/AMReX_CoordSys.H
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_CoordSys.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Particle.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FArrayBox.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_BaseFab.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Loop.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Loop.nolint.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_BArena.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Arena.H \
+ /usr/include/c++/11/mutex /usr/include/c++/11/bits/unique_lock.h \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_CArena.H \
+ /usr/include/c++/11/set /usr/include/c++/11/bits/stl_set.h \
+ /usr/include/c++/11/bits/stl_multiset.h \
+ /usr/include/c++/11/unordered_set \
+ /usr/include/c++/11/bits/unordered_set.h \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_DataAllocator.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MakeType.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Reduce.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Gpu.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuKernelInfo.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuLaunch.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuError.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuRange.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuDevice.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_OpenMP.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuMemory.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuReduce.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuAtomic.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuUtility.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuLaunchGlobal.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuLaunchMacrosC.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuLaunchMacrosC.nolint.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuLaunchFunctsC.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuLaunchFunctsSIMD.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuLaunch.nolint.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_CTOParallelForImpl.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuBuffer.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuContainers.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_PODVector.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Enum.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuAllocators.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MemPool.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuAsyncArray.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_GpuElixir.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_CudaGraph.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MFIter.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FabArrayBase.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParallelReduce.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Scan.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FabConv.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FabFactory.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParmParse.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_IParser.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_IParser_Exe.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_IParser_Y.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Stack.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Parser.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Parser_Exe.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Parser_Y.H \
+ /usr/include/c++/11/optional /usr/include/c++/11/variant \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleContainer.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleContainerBase.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParGDB.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MultiFab.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FabArray.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_BoxDomain.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_LayoutData.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_BaseFabUtility.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MFParallelFor.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MFParallelForC.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_TagParallelFor.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParReduce.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FabArrayCommI.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FBI.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_PCI.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FabArrayUtility.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_NonLocalBC.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_NonLocalBCImpl.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleUtil.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MakeParticle.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleTile.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ArrayOfStructs.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_StructOfArrays.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleTileRT.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleBufferMap.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_iMultiFab.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_IArrayBox.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleLocator.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_DenseBins.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_BinIterator.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_VisMF.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_AsyncOut.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_NFiles.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_VisMFBuffer.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MultiFabUtil.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MultiFabUtil_C.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MultiFabUtil_nd_C.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MultiFabUtil_3D_C.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_MultiFabUtilI.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_VectorIO.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_FPC.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_IntConv.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_Particle_mod_K.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleMPIUtil.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleReduce.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleCommunication.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_SparseBins.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleTransformation.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleMesh.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParIter.H \
+ /usr/include/c++/11/random /usr/include/c++/11/bits/random.h \
+ /usr/include/x86_64-linux-gnu/c++/11/bits/opt_random.h \
+ /usr/include/c++/11/bits/random.tcc \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleInit.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleContainerI.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_ParticleIO.H \
+ /data/mfulghieri/amrex_project/install_amrex/include/AMReX_WriteBinaryParticleData.H

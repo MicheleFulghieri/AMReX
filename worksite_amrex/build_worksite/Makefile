@@ -129,29 +129,29 @@ executable/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/executable.dir/build.make CMakeFiles/executable.dir/build
 .PHONY : executable/fast
 
-exercises/coord.o: exercises/coord.cpp.o
-.PHONY : exercises/coord.o
+exercises/cic.o: exercises/cic.cpp.o
+.PHONY : exercises/cic.o
 
 # target to build an object file
-exercises/coord.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/executable.dir/build.make CMakeFiles/executable.dir/exercises/coord.cpp.o
-.PHONY : exercises/coord.cpp.o
+exercises/cic.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/executable.dir/build.make CMakeFiles/executable.dir/exercises/cic.cpp.o
+.PHONY : exercises/cic.cpp.o
 
-exercises/coord.i: exercises/coord.cpp.i
-.PHONY : exercises/coord.i
+exercises/cic.i: exercises/cic.cpp.i
+.PHONY : exercises/cic.i
 
 # target to preprocess a source file
-exercises/coord.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/executable.dir/build.make CMakeFiles/executable.dir/exercises/coord.cpp.i
-.PHONY : exercises/coord.cpp.i
+exercises/cic.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/executable.dir/build.make CMakeFiles/executable.dir/exercises/cic.cpp.i
+.PHONY : exercises/cic.cpp.i
 
-exercises/coord.s: exercises/coord.cpp.s
-.PHONY : exercises/coord.s
+exercises/cic.s: exercises/cic.cpp.s
+.PHONY : exercises/cic.s
 
 # target to generate assembly for a file
-exercises/coord.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/executable.dir/build.make CMakeFiles/executable.dir/exercises/coord.cpp.s
-.PHONY : exercises/coord.cpp.s
+exercises/cic.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/executable.dir/build.make CMakeFiles/executable.dir/exercises/cic.cpp.s
+.PHONY : exercises/cic.cpp.s
 
 main.o: main.cpp.o
 .PHONY : main.o
@@ -186,9 +186,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... executable"
-	@echo "... exercises/coord.o"
-	@echo "... exercises/coord.i"
-	@echo "... exercises/coord.s"
+	@echo "... exercises/cic.o"
+	@echo "... exercises/cic.i"
+	@echo "... exercises/cic.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
