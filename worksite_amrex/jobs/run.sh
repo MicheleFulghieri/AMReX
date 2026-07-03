@@ -14,7 +14,7 @@ conda activate amrex
 
 module load gcc-11.3.0/ompi-4.1.4_nccl
 
-cd /data/mfulghieri/amrex_project/worksite_amrex/build_worksite
+cd /data/mfulghieri/amrex_project/worksite_amrex/bin
 
 mpirun -np 4 --mca btl ^openib ./executable  # ^ for exclude (error in the logs)
 

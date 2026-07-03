@@ -6,7 +6,12 @@ last_chk
 
 build/
 build_worksite/
+build_amrex/
+install_amrex/
+CMakeFiles/
 outputs/
+plt*/
+bin/
 
 *.hdf5
 *.png

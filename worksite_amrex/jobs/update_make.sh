@@ -21,5 +21,7 @@ make -j30
 
 echo "Successfully make the modified files."
 
+cd /data/mfulghieri/amrex_project/worksite_amrex/bin
+
 # Launch the job
 mpirun -np 4 --mca btl ^openib ./executable
