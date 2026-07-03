@@ -1,5 +1,0 @@
-Loading gcc-11.3.0/ompi-4.1.4_nccl
-  Loading requirement: slurm-22.05.7
-[100%] Built target executable
-Successfully make the modified files.
-4 total processes failed to start
