@@ -16,6 +16,7 @@
 #include <AMReX_MFIter.H> 
 #include <AMReX_MultiFab.H>
 #include <AMReX_ParallelDescriptor.H>
+// #include <AMReX_WritePlotFile.H>
 
 
 void exercise_cic(); 

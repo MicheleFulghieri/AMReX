@@ -1,0 +1,42 @@
+plt*
+chk*
+last_chk
+*.log
+.vscode/
+
+build/
+build_worksite/
+outputs/
+
+*.hdf5
+*.png
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app

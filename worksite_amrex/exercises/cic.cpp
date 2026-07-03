@@ -59,10 +59,14 @@ void exercise_cic() {
         amrex::Print() << "   > Inserted particle: " << p.id() << " in position (" << p.pos(0) << ", " << p.pos(1) << ", " << p.pos(2) << ")" << std::endl;
     }  // end for mfiter
 
+    amrex::Long num_bef = pc.TotalNumberOfParticles();
+    amrex::Print() << "Particles before redistribution: " << num_bef << std::endl;
     pc.Redistribute();   
+    amrex::Long num_aft = pc.TotalNumberOfParticles();
+    amrex::Print() << "Particles after redistribution: " << num_aft << std::endl;
 
     // Save plotfile
-    std::string save_path = "./outputs";
+    std::string save_path = "./exercises/outputs";
     std::string plotfile_name = "plt_particles";
     amrex::Vector<std::string> real_comp_names{"rsoa"};   // vector with the real SoA component
     amrex::Vector<std::string> int_comp_names{"isoa"};
